@@ -1,59 +1,105 @@
-# 📸 Instagram Photo Feed
+# Instagram Photo Feed
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
----
+A static Instagram-inspired photo feed built with **HTML5** and **CSS3**.
 
-# 📖 Overview
-
-Instagram Photo Feed is a static web page built with HTML and CSS that recreates the layout of a simple social media photo feed.
-
-This project was developed to practice semantic HTML, CSS styling, layout techniques, and responsive page structure.
+This project recreates a social media feed interface while demonstrating semantic HTML, modern CSS layout techniques, responsive design principles, and clean frontend development practices.
 
 ---
 
-# ✨ Features
+## Preview
 
-- 📸 Instagram-style photo feed
-- 🎨 Custom CSS styling
-- 📱 Simple responsive layout
-- 📝 Multiple feed posts
-- 🖼️ External image integration
+![Instagram Photo Feed](docs/screenshots/home.jpg)
 
 ---
 
-# 🛠️ Tech Stack
+## Features
+
+- Instagram-inspired feed layout
+- Multiple photo posts
+- Clean and responsive interface
+- Semantic HTML structure
+- CSS-based layout and styling
+
+---
+
+## Tech Stack
+
+### Frontend
 
 - HTML5
 - CSS3
 
 ---
 
-# 🧠 What I Learned
+## Project Structure
 
-Through this project I practiced:
+```text
+src/
+│
+├── assets/
+│   └── img/
+│
+├── index.html
+└── style.css
 
-- Semantic HTML
-- CSS layouts
-- Typography
-- Spacing and alignment
-- Responsive design fundamentals
+docs/
+└── screenshots/
+    └── home.jpg
+```
 
 ---
 
-# 🚀 Installation
+## Installation
 
-Clone the repository
+### Prerequisites
+
+- Web browser
+
+### Installation
 
 ```bash
+# Clone the repository
 git clone https://github.com/meylin103/instagram-photo-feed.git
 ```
 
-Open `index.html` in your browser.
+Open the `index.html` file in your preferred web browser or run the project using a local development server.
 
 ---
 
-# 📄 License
+## Skills Demonstrated
 
-This project was developed as part of my Full Stack Software Development learning journey and is included in my professional portfolio.
+- Semantic HTML
+- CSS Layout
+- Typography
+- Flexbox
+- Spacing and Alignment
+- Responsive Design
+- UI Recreation
+- Clean Code Organization
+
+---
+
+## Roadmap
+
+- [ ] Add dark mode
+- [ ] Improve mobile responsiveness
+- [ ] Add hover animations
+- [ ] Replace placeholder images with custom content
+
+---
+
+## Author
+
+**Meilyn Fuentes**
+
+AWS Certified Cloud Practitioner
+
+Full Stack Developer
+
+Cloud & Backend Enthusiast
+
+- GitHub: https://github.com/meylin103
+- LinkedIn: https://www.linkedin.com/in/meilynfuentes
